@@ -1,18 +1,20 @@
 # Atle E. Rimehaug | PhD
 
-Research software and data science consultant at University of Bonn/University Hospital Bonn. 
+Research software and data science consultant at University of Bonn and University Hospital Bonn. 
 
-Background:
+### 🌱 Background:
 - BSc in Cognitive Psychology
 - MSc (5-year program) in Applied Physics and Mathematics
 - PhD in Computational Neuroscience.
 
-Love creating data-driven models to uncover hidden truths about the world, be it in physics, neuroscience, economics, or social science. Currently building forecasting models from [Modern Time Series Forecasting with Python](https://www.amazon.de/-/en/Modern-Time-Forecasting-Python-industry-ready-ebook/dp/B0BHJ9ZX4Q) and using them to predict electricity prices: https://github.com/atleer/forecast-electricity-markets.
+:computer: Love creating data-driven models to uncover hidden truths about the world, be it in physics, neuroscience, economics, or social science.
 
-### Scientific publications
+:zap: Currently building forecasting models from [Modern Time Series Forecasting with Python](https://www.amazon.de/-/en/Modern-Time-Forecasting-Python-industry-ready-ebook/dp/B0BHJ9ZX4Q) and using them to predict electricity prices: https://github.com/atleer/forecast-electricity-markets.
+
+### :microscope: Scientific publications
 Available at [Google Scholar](https://scholar.google.com/citations?user=reyNc7MAAAAJ&hl=en&oi=ao).
 
-### Teaching
+### :teacher: Teaching
 
 Co-developed a [learning platform](https://learn.ibots-bonn.de/) for teaching programming and scientific analysis skills.
 
